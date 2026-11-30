@@ -3,7 +3,7 @@
 import { useParams, useRouter } from "next/navigation"
 import { useState, useEffect, Suspense } from "react"
 import { getMenuById } from "@/app/components/route"
-import { FaArrowRight, FaStar, FaUtensils } from "react-icons/fa6"
+import { FaArrowRight, FaStar, FaUtensils, FaMapLocation } from "react-icons/fa6"
 import Link from "next/link"
 
 function DetailMakananContent() {
@@ -151,33 +151,70 @@ function DetailMakananContent() {
                     </div>
                 </div>
 
-                <div className="w-full h-full">
-                    <h1 className="text-4xl font-[Playfair_Display] font-semibold">
+                <div className="w-full min-h-full mt-10 px-3 pb-3">
+                    <h1 className="text-4xl font-[Playfair_Display] font-semibold pl-3">
                         Restoran yang Menyediakan
                     </h1>
 
                     {makanan.restoran?.length > 0 ? (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
+                        <div className="flex flex-col gap-4 mt-4 px-3 w-full">
                             {makanan.restoran.map((resto, index) => (
-                                <div key={index} className="p-4 rounded-xl border bg-white/70">
-                                    <h2 className="font-bold text-lg">{resto.nama_restoran}</h2>
-                                    <p className="text-sm text-gray-600">{resto.lokasi}</p>
-                                    <p className="text-xs text-stone-500 mt-1">{resto.catatan}</p>
+                                <div
+                                    key={index}
+                                    className="flex flex-col sm:flex-row overflow-hidden w-full min-h-70"
+                                >
+                                    {/* BAGIAN KIRI: Preview Lokasi Restoran */}
+                                    <div className="flex flex-col sm:flex-row w-full">
+                                        <div className="w-full sm:w-64 h-44 sm:h-auto shrink-0 bg-stone-200">
+                                            {resto.google_maps?.[0] ? (
+                                                <iframe
+                                                    src={`https://www.google.com/maps?q=${encodeURIComponent(
+                                                        resto.google_maps[0].nama_tempat
+                                                    )}&output=embed`}
+                                                    className=" w-full h-full border-0"
+                                                    loading="lazy"
+                                                    title={resto.nama_restoran}
+                                                />
+                                            ) : (
+                                                <div className="w-full h-full flex items-center justify-center text-sm text-stone-500">
+                                                    Foto restoran
+                                                </div>
+                                            )}
+                                        </div>
+                                        <div className="flex flex-col justify-center flex-1 p-4">
+                                            <span className="text-sm bg-stone-100 border border-stone-300 text-stone-700 w-fit px-2.5 py-0.5 rounded-md mb-2">
+                                                Restoran
+                                            </span>
 
-                                    {/* Loop array google_maps */}
-                                    <div className="flex flex-wrap gap-2 mt-3">
-                                        {resto.google_maps?.map((map, mapIdx) => (
-                                            <a
-                                                key={mapIdx}
-                                                href={map.url}
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                className="text-xs bg-amber-500 text-black px-3 py-1.5 rounded-full font-semibold hover:bg-amber-400"
-                                            >
-                                                📍 {map.nama_tempat}
-                                            </a>
-                                        ))}
+                                            <h2 className="font-bold sm:text-4xl text-xl font-[Playfair_Display]">
+                                                {resto.nama_restoran}
+                                            </h2>
+                                            <p className="text-sm text-gray-600 pt-1">
+                                                {resto.lokasi}
+                                            </p>
+                                            <p className="text-xs text-stone-500 mt-1">{resto.catatan}</p>
+                                        </div>
                                     </div>
+
+                                    {/* BAGIAN KANAN: Detail Restoran */}
+                                        {/* Loop array google_maps */}
+                                        <ul className="flex flex-wrap gap-2 mt-3 items-center">
+                                            {resto.google_maps?.map((map, mapIdx) => (
+                                                <li key={mapIdx}>
+                                                    <a
+                                                        href={map.url}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="w-full h-fit sm:text-base text-sm justify-center items-center flex bg-white/75 text-black px-3 py-1.5 rounded-lg font-semibold hover:bg-white/50 text-nowrap gap-2 font-[Montserrat] shadow-lg"
+                                                    >
+                                                    {/* Lihat Detail */}
+                                                    <FaMapLocation
+                                                    className="text-black"/> 
+                                                     {map.nama_tempat}
+                                                    </a>
+                                                </li>
+                                            ))}
+                                        </ul>
                                 </div>
                             ))}
                         </div>

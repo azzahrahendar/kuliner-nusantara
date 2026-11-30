@@ -148,7 +148,7 @@ export default function Jelajahi() {
                             Kuliner Khas {selectedIsland?.nama}
                         </h2> */}
                         <p className="text-gray-500 font-[Montserrat] text-sm mt-1">
-                            Menampilkan makanan khas dari pulau {selectedIsland?.nama}
+                            Menampilkan makanan khas dari berbagai pulau
                         </p>
                     </div>
                 </div>

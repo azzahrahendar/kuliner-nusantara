@@ -108,7 +108,7 @@ export function getRestoranByMenu(menuName, pulauName) {
         // Ambil restoran yang cakupan_makanan-nya berisi nama makanan ini
         return [...halalList, ...nonHalalList].filter((resto) =>
             resto.cakupan_makanan?.some(
-                (makanan) => makanan.toLowerCase().trim() === targetMenu
+                (makanan) => makanan.toLowerCase().trim().includes(targetMenu)
             )
         )
     })
