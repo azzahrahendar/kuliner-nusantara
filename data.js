@@ -422,7 +422,7 @@ const DATA_PULAU = [
                             "traditional",
                             "padang"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto_Padang",
 
                     "price_range_ind": "Rp25.000 - Rp35.000",
@@ -951,7 +951,7 @@ const DATA_PULAU = [
                             "food",
                             "sumatera barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp25.000 - Rp35.000",
@@ -2156,7 +2156,7 @@ const DATA_PULAU = [
                             "food",
                             "lampung"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp5.000 - Rp10.000",
@@ -2444,7 +2444,176 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "RM Pagi Sore / RM Sederhana",
+                    "lokasi": "Padang & Palembang",
+                    "catatan": "Langganan review food vlogger, selalu penuh saat jam makan",
+                    "cakupan_makanan": [
+                        "Rendang",
+                        "Dendeng Balado",
+                        "Ayam Pop",
+                        "Gulai Tunjang",
+                        "Sambal Sumatera",
+                        "Tumis Sayur",
+                        "Kerupuk Sumatera Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Pagi Sore Padang",
+                            "url": "https://maps.app.goo.gl/CuUZkTSsjs8oEMBA9"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Padang Ajo Ramon / Sate Itjap",
+                    "lokasi": "Padang",
+                    "catatan": "Viral sebagai sate padang paling ramai & bumbunya pekat",
+                    "cakupan_makanan": [
+                        "Sate Padang",
+                        "Sate Padang Pariaman",
+                        "Soto Padang",
+                        "Soto Sumatera Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Sate Itjap Padang",
+                            "url": "https://maps.app.goo.gl/vq9wkcY7vgUfSjGg8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pempek Beringin & Mie Celor 26 Ilir H.M. Syafei",
+                    "lokasi": "Palembang",
+                    "catatan": "Wajib mampir wisatawan & viral di TikTok, antre panjang tiap akhir pekan",
+                    "cakupan_makanan": [
+                        "Pempek",
+                        "Tekwan",
+                        "Mie Celor",
+                        "Mie Kuah Sumatera Selatan",
+                        "Es Campur"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Pempek Bringin Palembang",
+                            "url": "https://maps.app.goo.gl/Fup6TczU1EVMTCyBA"
+                        },
+                        {
+                            "nama_tempat": "Mie Celor 26 Ilir H.M Syafei",
+                            "url": "https://maps.app.goo.gl/3eqUDnwT4bznGqsAA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Bika Ambon Ati Raja / Zulaikha",
+                    "lokasi": "Medan",
+                    "catatan": "Sering viral untuk oleh-oleh Medan yang ludes sebelum sore",
+                    "cakupan_makanan": [
+                        "Bika Ambon",
+                        "Kue Basah",
+                        "Kerupuk"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Bika Ambon Zulaikha Medan",
+                            "url": "https://maps.app.goo.gl/2itbRyKtMZcx9dGj9"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Mie Razali & Ayam Tangkap Atjeh Rayeuk",
+                    "lokasi": "Banda Aceh",
+                    "catatan": "Selalu masuk daftar kuliner wajib Aceh di medsos, ramai dari pagi sampai malam",
+                    "cakupan_makanan": [
+                        "Mie Aceh",
+                        "Ayam Tangkap",
+                        "Ikan Bakar Aceh",
+                        "Sate Aceh",
+                        "Sambal Aceh",
+                        "Es Campur Aceh",
+                        "Kue Basah Aceh",
+                        "Kerupuk Aceh"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Mie Razali",
+                            "url": "https://maps.app.goo.gl/HTsvSDatvyfiJxi56"
+                        },
+                        {
+                            "nama_tempat": "Ayam & Bebek Tangkap Atjeh Rayeuk",
+                            "url": "https://maps.app.goo.gl/EgbubJxE2P7BhLjA8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Lempah Kuning Muara & Mie Koba Iskandar",
+                    "lokasi": "Bangka Belitung",
+                    "catatan": "Viral karena kuah lempah kuningnya yang segar & mie ikannya yang khas",
+                    "cakupan_makanan": [
+                        "Lempah Kuning",
+                        "Ikan Bakar Kepulauan Bangka Belitung",
+                        "Mie Kuah Kepulauan Bangka Belitung",
+                        "Sate & Sambal Kepulauan Bangka Belitung"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Lempah Kuning Muara",
+                            "url": "https://maps.app.goo.gl/qyeEFdGVqhkb8iCW8"
+                        },
+                        {
+                            "nama_tempat": "Mie Koba Iskandar",
+                            "url": "https://maps.app.goo.gl/LLMGG5mdLboEJHSFA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pindang Meranjat Riu / RM Begadang & Bencoolen Coffee House",
+                    "lokasi": "Bandar Lampung & Bengkulu",
+                    "catatan": "Ramai wisatawan & anak muda lokal",
+                    "cakupan_makanan": [
+                        "Bubur Ayam Lampung",
+                        "Es Campur Lampung",
+                        "Tumis Sayur Lampung",
+                        "Kopi Khas Bengkulu",
+                        "Kopi Khas Jambi",
+                        "Tumis Sayur Bengkulu",
+                        "Nasi Goreng Jambi",
+                        "Sate Jambi",
+                        "Kerupuk Jambi/Riau/Kepulauan Riau",
+                        "Sate Kepulauan Riau",
+                        "Nasi Goreng & Es Campur Sumatera Utara"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Begadang Bandar Lampung",
+                            "url": "https://maps.app.goo.gl/sHo1THC3dy286uAN9"
+                        },
+                        {
+                            "nama_tempat": "Bencoolen Coffee House",
+                            "url": "https://maps.app.goo.gl/eXsvAD7KWpnhmUoh6"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "BPK Tesalonika",
+                    "lokasi": "Medan",
+                    "catatan": "Sangat viral di TikTok & YouTube sebagai BPK terenak dan paling ramai di Medan",
+                    "cakupan_makanan": [
+                        "Babi Panggang Karo (BPK)"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Rumah Makan BPK Tesalonika",
+                            "url": "https://maps.app.goo.gl/HtG18E6AjD2nB4r36"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 2,
@@ -3301,7 +3470,7 @@ const DATA_PULAU = [
                             "food",
                             "jawa barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -3350,7 +3519,7 @@ const DATA_PULAU = [
                             "food",
                             "jawa timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -3840,7 +4009,7 @@ const DATA_PULAU = [
                             "food",
                             "banten"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -3983,7 +4152,7 @@ const DATA_PULAU = [
                             "food",
                             "jawa timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -4906,7 +5075,235 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Gudeg Yu Djum & Sate Klathak Pak Pong",
+                    "lokasi": "Yogyakarta",
+                    "catatan": "Kuliner legendaris wajib wisatawan Jogja, selalu ramai antrean & langganan review food vlogger",
+                    "cakupan_makanan": [
+                        "Gudeg",
+                        "Mangut Lele",
+                        "Sate Klatak",
+                        "Sate Daerah Istimew Yogyakarta",
+                        "Ayam Bakar DI Yogyakarta",
+                        "Tumis Sayur DI Yogyakarta",
+                        "Nasi Goreng DI Yogyakarta"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Gudeg Yu Djum",
+                            "url": "https://maps.app.goo.gl/1XSZ2i1AxXdJ24B87"
+                        },
+                        {
+                            "nama_tempat": "Sate Klathak Pak Pong",
+                            "url": "https://maps.app.goo.gl/KxsNSdJmrMCADeMY8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Nasi Liwet Bu Wongso Lemu & Sate Kambing Tambak Segaran",
+                    "lokasi": "Surakarta/Solo, Jawa Tengah",
+                    "catatan": "Ikon kuliner malam dan sate buntel paling viral di Solo, langganan pejabat hingga artis",
+                    "cakupan_makanan": [
+                        "Nasi Liwet Solo",
+                        "Tongseng",
+                        "Mie Kuah Jawa Tengah",
+                        "Kue Basah Jawa Tengah",
+                        "Sambal Jawa Tengah",
+                        "Kopi Khas Jawa Tengah"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Nasi Liwet Bu Wongso Lemu",
+                            "url": "https://maps.app.goo.gl/Eekzi7La4j4ztmzu5"
+                        },
+                        {
+                            "nama_tempat": "Sate Kambing Tambak Segaran",
+                            "url": "https://maps.app.goo.gl/GxQPwR2NcesWcmyz5"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Loenpia Gang Lombok",
+                    "lokasi": "Semarang",
+                    "catatan": "Lumpia tertua dan paling legendaris di Semarang, selalu antre untuk oleh-oleh maupun makan di tempat",
+                    "cakupan_makanan": [
+                        "Lumpia Semarang"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Loenpia Gang Lombok",
+                            "url": "https://www.google.com/maps/search/?api=1&query=Loenpia+Gang+Lombok+Semarang"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Rawon Setan-Embong Malang, Soto Ayam Lamongan Cak Har, & Rujak Cingur Ahmad Jais",
+                    "lokasi": "Surabaya, Jawa Timur",
+                    "catatan": "Trio kuliner Surabaya paling ikonik dan sering masuk liputan TV & vlog, tidak pernah sepi pembeli",
+                    "cakupan_makanan": [
+                        "Rawon",
+                        "Soto Lamongan",
+                        "Tahu Tek",
+                        "Rujak Cingur",
+                        "Bubur Ayam Jawa Timur",
+                        "Nasi Goreng Jawa Timur",
+                        "Kerupuk Jawa Timur",
+                        "Sambal Jawa Timur"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Rawon Setan-Embong Malang",
+                            "url": "https://maps.app.goo.gl/aPKVijPoFpBJHsaTA"
+                        },
+                        {
+                            "nama_tempat": "Soto Ayam Lamongan Cak HAR",
+                            "url": "https://maps.app.goo.gl/NKjwnJetEshApod1A"
+                        },
+                        {
+                            "nama_tempat": "Rujak Cingur Ahmad Jais",
+                            "url": "https://maps.app.goo.gl/hZiNg3HcJqyY7qid7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Batagor Kingsley & Empal Gentong Haji Apud",
+                    "lokasi": "Bandung & Cirebon, Jawa Barat",
+                    "catatan": "Destinasi kuliner wajib akhir pekan di Bandung dan Cirebon, antrean panjang terutama saat musim liburan",
+                    "cakupan_makanan": [
+                        "Batagor",
+                        "Seblak",
+                        "Empal Gentong",
+                        "Bubur Ayam Jawa Barat",
+                        "Sate Jawa Barat",
+                        "Kopi Khas Jawa Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Batagor Kingsley",
+                            "url": "https://maps.app.goo.gl/7T9MT9Roa8XKKK2j8"
+                        },
+                        {
+                            "nama_tempat": "Empal Asem Empal Gentong Haji Apud",
+                            "url": "https://maps.app.goo.gl/uAHjXYhNCqM8fLwk6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Kerak Telor Menteng & Bandar Djakarta (DKI Jakarta) serta Rumah Makan Khas Banten",
+                    "lokasi": "DKI Jakarta & Serang, Banten",
+                    "catatan": "Spot kuliner seafood & hidangan khas Betawi-Banten paling populer dan ramai keluarga setiap hari",
+                    "cakupan_makanan": [
+                        "Kerak Telor",
+                        "Ikan Bakar DKI Jakarta",
+                        "Es Campur DKI Jakarta",
+                        "Tumis Sayur DKI Jakarta",
+                        "Kerupuk DKI Jakarta",
+                        "Sambal DKI Jakarta",
+                        "Bubur Ayam Banten",
+                        "Ayam Bakar Banten",
+                        "Nasi Goreng Banten",
+                        "Tumis Sayur Banten",
+                        "Kue Basah Banten",
+                        "Kerupuk Banten",
+                        "Sambal Banten"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Bandar Djakarta Ancol",
+                            "url": "https://maps.app.goo.gl/za6czB3QDHds71bG6"
+                        },
+                        {
+                            "nama_tempat": "Sate Bandeng Bekakak Hj. Mariyam",
+                            "url": "https://maps.app.goo.gl/goC1JJVJbuf99eZC7"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "Lumpia Semarang (Versi Non-Halal) & Sate Babi Tambak Segaran",
+                    "lokasi": "Semarang & Solo, Jawa Tengah",
+                    "catatan": "Sate babi legendaris di Solo dan pusat kuliner malam Pecinan Semarang yang selalu ramai dikunjungi",
+                    "cakupan_makanan": [
+                        "Lumpia Semarang (varian isian babi)",
+                        "Mie Kuah Jawa Tengah (Bakmi Babi/Pangsit)",
+                        "Sate Babi (adaptasi menu sate Jawa Tengah)",
+                        "Sambal Jawa Tengah",
+                        "Kopi Khas Jawa Tengah"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Waroeng Semawis",
+                            "url": "https://maps.app.goo.gl/7XEGtrzJnHhKFWJh8"
+                        },
+                        {
+                            "nama_tempat": "Sate Babi Asli Tambaksegaran",
+                            "url": "https://maps.app.goo.gl/xXx1FqtwPgByVe148"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Babi Podjok & Rumah Makan Non-Halal Yogyakarta",
+                    "lokasi": "Yogyakarta, DI Yogyakarta",
+                    "catatan": "Hidden gem kuliner malam non-halal paling hits di Jogja, sering viral di media sosial",
+                    "cakupan_makanan": [
+                        "Sate DI Yogyakarta (Sate Babi)",
+                        "Nasi Goreng DI Yogyakarta (Nasi Goreng Babi/Lapciong)",
+                        "Tumis Sayur DI Yogyakarta (Ca Sayur Babi)"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Sate Babi Jalanan Yogyakarta",
+                            "url": "https://maps.app.goo.gl/oeBtvhSxsgU2ttXU7"
+                        },
+                        {
+                            "nama_tempat": "Bakmi nCek Dhian",
+                            "url": "https://maps.app.goo.gl/amrDc9wGiA8mxQ4V6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Depot Bakmi & Nasi Goreng Babi Surabaya",
+                    "lokasi": "Surabaya, Jawa Timur",
+                    "catatan": "Langganan pecinta masakan Tionghoa non-halal di Surabaya dengan porsi melimpah dan selalu ramai",
+                    "cakupan_makanan": [
+                        "Nasi Goreng Jawa Timur (Nasi Goreng Babi/Merah)",
+                        "Bubur Ayam Jawa Timur (Bubur Babi/Cakwe)",
+                        "Kerupuk Jawa Timur (Kerupuk Kulit Babi/Samcam)",
+                        "Sambal Jawa Timur"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Aan Ping Lao",
+                            "url": "https://maps.app.goo.gl/jVCjUsz3kcrBk7ju7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Kuliner Non-Halal Cibadak / Sudirman Street & Cirebon",
+                    "lokasi": "Bandung & Cirebon, Jawa Barat",
+                    "catatan": "Pusat wisata kuliner malam non-halal paling ramai di Bandung dan Cirebon, penuh tiap akhir pekan",
+                    "cakupan_makanan": [
+                        "Sate Jawa Barat (Sate Babi Cibadak)",
+                        "Bubur Ayam Jawa Barat (Bubur Babi/Tionghoa)",
+                        "Kopi Khas Jawa Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Imah Babi",
+                            "url": "https://maps.app.goo.gl/is3ebcQmUCj8esmD9"
+                        },
+                        {
+                            "nama_tempat": "Kantin Suka Mampir",
+                            "url": "https://maps.app.goo.gl/XwuoJviVxeSfRuKz7"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 3,
@@ -4969,7 +5366,7 @@ const DATA_PULAU = [
                             "south kalimantan",
                             "cempedak"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20bakar.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20goreng%20(2).JPG?width=800",
                     "price_range_ind": "Rp23.000 - Rp35.000",
                     "price_source": "https://food.detik.com/rumah-makan/d-8576320/5-ayam-bakar-enak-di-jakarta-mulai-rp-23-ribuan-dengan-sambal-juara",
                     "rating": null,
@@ -5021,7 +5418,7 @@ const DATA_PULAU = [
                             "kalimantan",
                             "sweet savory chicken"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20masak%20merah.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20goreng%20(2).JPG?width=800",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": null,
@@ -5173,7 +5570,7 @@ const DATA_PULAU = [
                             "kalimantan seafood",
                             "crispy crab"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soft%20Shell%20Crab%20(3627310255).jpg?width=800",
+                        "image": null,
                     "price_range_ind": "Rp20.000 - Rp30.000",
                     "price_source": "https://travel.kompas.com/read/2019/09/18/141826127/daripada-rebutan-rendang-datangi-3-rumah-makan-dengan-rendang-paling-enak-di",
                     "rating": 4.1,
@@ -5220,7 +5617,7 @@ const DATA_PULAU = [
                             "traditional",
                             "banjarmasin"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto_Banjar",
 
                     "price_range_ind": "Rp100.000 - Rp300.000",
@@ -5318,7 +5715,7 @@ const DATA_PULAU = [
                             "traditional",
                             "banjarmasin"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20Kuning%20dan%20Ungkep%20Ayam.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20goreng%20indonesia.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Nasi_kuning",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -5367,7 +5764,7 @@ const DATA_PULAU = [
                             "traditional",
                             "banjar"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kue%20Bingka%20mini.jpg?width=800",
+                        "image": null,
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bingka",
 
                     "price_range_ind": "Rp20.000 - Rp30.000",
@@ -5851,7 +6248,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -5949,7 +6346,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan tengah"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -5998,7 +6395,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan tengah"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp13.000 - Rp30.000",
@@ -6047,7 +6444,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -6194,7 +6591,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -6292,7 +6689,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp13.000 - Rp30.000",
@@ -6533,7 +6930,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -6766,7 +7163,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp13.000 - Rp30.000",
@@ -6815,7 +7212,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -6913,7 +7310,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -6962,7 +7359,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp13.000 - Rp30.000",
@@ -7256,7 +7653,7 @@ const DATA_PULAU = [
                             "food",
                             "kalimantan selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -7366,7 +7763,206 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Soto Banjar Bang Amat & Lontong Orari",
+                    "lokasi": "Banjarmasin, Kalimantan Selatan",
+                    "catatan": "Kuliner paling ikonik di Banjarmasin dengan pemandangan tepi sungai, selalu penuh wisatawan & vlogger",
+                    "cakupan_makanan": [
+                        "Soto Banjar",
+                        "Soto Kalimantan Selatan",
+                        "Ketupat Kandangan",
+                        "Nasi Kuning Banjar",
+                        "Ayam Masak Habang",
+                        "Ayam Bakar Manday Sambal Seruit",
+                        "Bingka Barantai",
+                        "Bubur Ayam Kalimantan Selatan",
+                        "Mie Kuah Kalimantan Selatan",
+                        "Kerupuk Kalimantan Selatan"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Soto Banjar Bang Amat",
+                            "url": "https://maps.app.goo.gl/SCVcAXitsnDrg3838"
+                        },
+                        {
+                            "nama_tempat": "Lontong Orari Banjarmasin",
+                            "url": "https://maps.app.goo.gl/NQ1F5uTCGxfxakpP8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Restoran Dandito & RM Banjar / Kutai Samarinda",
+                    "lokasi": "Balikpapan & Samarinda, Kalimantan Timur",
+                    "catatan": "Terkenal sebagai restoran kepiting soka dan masakan khas Kaltim paling populer, wajib reservasi saat jam makan",
+                    "cakupan_makanan": [
+                        "Kepiting Soka",
+                        "Amplang",
+                        "Ayam Cincane",
+                        "Gence Ruan",
+                        "Ikan Bakar Kalimantan Timur",
+                        "Soto Kalimantan Timur",
+                        "Es Campur Kalimantan Timur",
+                        "Kue Basah Kalimantan Timur",
+                        "Kopi Khas Kalimantan Timur",
+                        "Kerupuk Kalimantan Timur"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Dandito Restaurant",
+                            "url": "https://maps.app.goo.gl/HGyquK8x2nKvSYU58"
+                        },
+                        {
+                            "nama_tempat": "Ayam Canton Samarinda Diponegoro",
+                            "url": "https://maps.app.goo.gl/Pjm4h78dDBFv1DcJ6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pondok Pengkang Peniti & Choipan A Hin / Bubur Pedas Pa' Ngah",
+                    "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
+                    "catatan": "Destinasi kuliner paling viral di Pontianak dan Singkawang, selalu ramai pengunjung dari pagi hingga malam",
+                    "cakupan_makanan": [
+                        "Pengkang",
+                        "Choi Pan",
+                        "Bubur Pedas",
+                        "Soto Kalimantan Barat",
+                        "Bubur Ayam Kalimantan Barat",
+                        "Es Campur Kalimantan Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Pondok Pengkang Peniti",
+                            "url": "https://maps.app.goo.gl/KVLWFQcAqBnKEDBe6"
+                        },
+                        {
+                            "nama_tempat": "Choi Pan Tho Ce “Cabang Kawasan Tradisional Marga Tjhia”",
+                            "url": "https://maps.app.goo.gl/xjbEDdEDmgG5P7P97"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Rumah Makan Samba",
+                    "lokasi": "Palangkaraya, Kalimantan Tengah",
+                    "catatan": "Rumah makan khas Dayak Kalimantan Tengah paling populer untuk mencicipi juhu umbut rotan autentik",
+                    "cakupan_makanan": [
+                        "Juhu Umbut Rotan",
+                        "Tumis Pakis",
+                        "Bubur Ayam Kalimantan Tengah",
+                        "Nasi Goreng Kalimantan Tengah",
+                        "Es Campur Kalimantan Tengah",
+                        "Sambal Kalimantan Tengah",
+                        "Kerupuk Kalimantan Tengah"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Rumah Makan Samba",
+                            "url": "https://maps.app.goo.gl/4URGwf8xdzWYMWyD7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Lemakan Samudra",
+                    "lokasi": "Tarakan, Kalimantan Utara",
+                    "catatan": "Spot kuliner seafood & masakan khas Kalimantan Utara paling ramai dan favorit warga lokal maupun wisatawan",
+                    "cakupan_makanan": [
+                        "Ikan Bakar Kalimantan Utara",
+                        "Ayam Bakar Kalimantan Utara",
+                        "Soto Kalimantan Utara",
+                        "Nasi Goreng Kalimantan Utara",
+                        "Mie Kuah Kalimantan Utara",
+                        "Tumis Sayur Kalimantan Utara",
+                        "Kue Basah Kalimantan Utara",
+                        "Kerupuk Kalimantan Utara"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Lemakan Samudra",
+                            "url": "https://maps.app.goo.gl/6B7Jvc9GPYNNS7ek8"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "Choi Pan Asiang & Bakmi Kepiting/Babi Pontianak",
+                    "lokasi": "Pontianak & Singkawang, Kalimantan Barat",
+                    "catatan": "Kuliner legendaris Pontianak yang selalu masuk vlog wisata kuliner, antrean panjang sejak pagi",
+                    "cakupan_makanan": [
+                        "Choi Pan (varian bengkuang/kucai dengan ebi dan minyak bawang/lemak babi)",
+                        "Mie Kuah Kalimantan Barat (Bakmi Babi/Pangsit)",
+                        "Nasi Goreng Kalimantan Barat (Nasi Goreng Babi/Lapciong)",
+                        "Es Campur Kalimantan Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "A Hin Chai Kue Panas Siam",
+                            "url": "https://maps.app.goo.gl/9kzJzEpFEoXW48HE6"
+                        },
+                        {
+                            "nama_tempat": "Oukie Bakmi Kepiting",
+                            "url": "https://maps.app.goo.gl/P293YNUSduyNoGwe8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Senang",
+                    "lokasi": "Tarakan, Kalimantan Utara",
+                    "catatan": "Rumah makan legendaris non-halal paling terkenal dan selalu ramai di Tarakan",
+                    "cakupan_makanan": [
+                        "Nasi Goreng Kalimantan Utara",
+                        "Mie Kuah Kalimantan Utara",
+                        "Tumis Sayur Kalimantan Utara",
+                        "Sate Babi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Senang",
+                            "url": "https://maps.app.goo.gl/v77eQ8E9QTpbiNTE6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Depot Masakan Tionghoa & Babi Banjarmasin",
+                    "lokasi": "Banjarmasin, Kalimantan Selatan",
+                    "catatan": "Spot favorit pecinta bakmi babi dan masakan Tionghoa autentik di Banjarmasin",
+                    "cakupan_makanan": [
+                        "Mie Kuah Kalimantan Selatan (Bakmi Babi)",
+                        "Nasi Goreng Kalimantan Selatan",
+                        "Kue Basah Kalimantan Selatan"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Bakmi Singkawang",
+                            "url": "https://maps.app.goo.gl/K9d8tLYKQ37NGmKC7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Babi Panggang & Kuliner Tionghoa Samarinda / Balikpapan",
+                    "lokasi": "Kalimantan Timur",
+                    "catatan": "Kedai legendaris di Balikpapan dan Samarinda yang viral untuk hidangan babi panggang & nasi campur Tionghoa",
+                    "cakupan_makanan": [
+                        "Nasi Goreng Kalimantan Timur",
+                        "Mie Kuah Kalimantan Timur",
+                        "Tumis Sayur",
+                        "Kopi Khas Kalimantan Timur (Kedai Kopi Tionghoa Non-Halal)"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Depot Miki",
+                            "url": "https://maps.app.goo.gl/2XF53cWQeKorZm3o6"
+                        },
+                        {
+                            "nama_tempat": "Depot Ahoy",
+                            "url": "https://maps.app.goo.gl/pwE99DoLQeZcPscN6"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 4,
@@ -7484,7 +8080,7 @@ const DATA_PULAU = [
                             "spicy yellow fish",
                             "basil fish"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pallumara%20ikan%20sunu-1.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
                     "price_range_ind": "Rp45.000 - Rp65.000",
                     "price_source": "https://makassar.tribunnews.com/2015/07/07/woku-ratulangi-di-hotel-sahid-rp-55-ribu",
                     "rating": null,
@@ -7883,7 +8479,7 @@ const DATA_PULAU = [
                             "traditional",
                             "makassar"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20goreng%20(2).jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ayam%20Bakar%20Bali.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Ayam_goreng",
 
                     "price_range_ind": "Rp20.000 - Rp35.000",
@@ -8978,7 +9574,7 @@ const DATA_PULAU = [
                             "food",
                             "sulawesi barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp8.000 - Rp12.000",
@@ -9321,7 +9917,7 @@ const DATA_PULAU = [
                             "food",
                             "sulawesi utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp8.000 - Rp12.000",
@@ -9560,7 +10156,7 @@ const DATA_PULAU = [
                             "food",
                             "sulawesi tenggara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp6.000 - Rp15.000",
@@ -9805,7 +10401,7 @@ const DATA_PULAU = [
                             "food",
                             "sulawesi selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp8.000 - Rp12.000",
@@ -9817,7 +10413,137 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Coto Nusantara, Pallubasa Serigala & Sop Saudara Irian",
+                    "lokasi": "Makassar",
+                    "catatan": "Tiga kuliner Makassar paling viral dan tidak pernah sepi pengunjung, Sop Saudara Irian bahkan buka 24 jam",
+                    "cakupan_makanan": [
+                        "Coto Makassar",
+                        "Pallubasa",
+                        "Sop Saudara",
+                        "Kopi Khas Sulawesi Selatan",
+                        "Bubur Ayam Sulawesi Selatan"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Coto Nusantara Makassar",
+                            "url": "https://maps.app.goo.gl/cXkNkQGbkpAnLopP8"
+                        },
+                        {
+                            "nama_tempat": "Pallubasa Serigala Makassar",
+                            "url": "https://maps.app.goo.gl/gLfLWshSrwnSDcpj8"
+                        },
+                        {
+                            "nama_tempat": "Sop Saudara Irian Makassar",
+                            "url": "https://maps.app.goo.gl/V4iP41NL9dUqG5x67"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Muda Mudi & Es Pisang Ijo Bravo",
+                    "lokasi": "Makassar",
+                    "catatan": "Sangat terkenal di medsos, langganan antre untuk jalangkote & es pisang ijo terenak",
+                    "cakupan_makanan": [
+                        "Jalangkote",
+                        "Es Pisang Ijo",
+                        "Mie Titi (tersedia juga di Mie Titi Boulevard)",
+                        "Ayam Goreng Sulawesi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Muda Mudi Makassar",
+                            "url": "https://maps.app.goo.gl/DFk5v4fy8VJQxqCV9"
+                        },
+                        {
+                            "nama_tempat": "Es Pisang Ijo Bravo Makassar",
+                            "url": "https://maps.app.goo.gl/cHQgnP2QQzSSbgi56"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Wakeke Tinutuan, RM Bakar Rica & Christine Klappertaart",
+                    "lokasi": "Manado",
+                    "catatan": "Destinasi wajib food vlogger saat ke Manado, selalu ramai",
+                    "cakupan_makanan": [
+                        "Tinutuan",
+                        "Ikan Woku Belanga",
+                        "Ikan Bakar Rica",
+                        "Ayam Rica-Rica",
+                        "Klappertaart",
+                        "Ikan Bakar Sulawesi Utara",
+                        "Nasi Goreng Sulawesi Utara",
+                        "Bubur Ayam Sulawesi Utara",
+                        "Tumis Sayur Sulawesi Utara",
+                        "Sambal Sulawesi Utara",
+                        "Es Campur Sulawesi Utara"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Wakeke Tinutuan Manado",
+                            "url": "https://maps.app.goo.gl/2ScgnVhfwU731qtj8"
+                        },
+                        {
+                            "nama_tempat": "RM Bakar Rica Manado",
+                            "url": "https://maps.app.goo.gl/QQanau58ukvQfD5o7"
+                        },
+                        {
+                            "nama_tempat": "Christine Klappertaart Manado",
+                            "url": "https://maps.app.goo.gl/G25R6gShz5e8rf4Q6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Meranti & RM Kapurung Khas Palopo",
+                    "lokasi": "Gorontalo & Palopo/Kendari",
+                    "catatan": "Populer dan ramai untuk menu binte biluhuta & kapurung",
+                    "cakupan_makanan": [
+                        "Binte Biluhuta",
+                        "Ayam Bakar Gorontalo",
+                        "Sate Gorontalo",
+                        "Mie Kuah Gorontalo",
+                        "Nasi Goreng Gorontalo",
+                        "Es Campur Gorontalo",
+                        "Kue Basah Gorontalo",
+                        "Kapurung",
+                        "Soto/Sate/Es Campur/Kopi/Kerupuk Sulawesi Tenggara"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Meranti Gorontalo",
+                            "url": "https://maps.app.goo.gl/YxxqLfbcotKPk1vJ8"
+                        },
+                        {
+                            "nama_tempat": "RM Kapurung Khas Palopo",
+                            "url": "https://maps.app.goo.gl/y71MiGgLbbpTrUKy5"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Kaledo Stereo & RM Khas Mandar",
+                    "lokasi": "Palu & Mamuju",
+                    "catatan": "Kaledo Stereo adalah tempat makan Kaledo paling terkenal dan ramai di Palu",
+                    "cakupan_makanan": [
+                        "Kaledo",
+                        "Tumis Sayur/Sambal/Es Campur/Kopi Sulawesi Tengah",
+                        "Ikan Bakar/Sate/Bubur Ayam/Nasi Goreng/Es Campur/Kue Basah/Kerupuk Sulawesi Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Kaledo Stereo Palu",
+                            "url": "https://maps.app.goo.gl/FjjkQLuCTyMqt6996"
+                        },
+                        {
+                            "nama_tempat": "RM Khas Mandar Mamuju",
+                            "url": "https://maps.app.goo.gl/JZ9EdztwM9eD1KrM8"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": []
+        }
     },
     {
         "id": 5,
@@ -9929,7 +10655,7 @@ const DATA_PULAU = [
                             "milk pie",
                             "custard tart"
                         ],
-                        "image": null,
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kue%20gapit%2C%202015-06-16.jpg?width=800",
                     "price_range_ind": "Rp20.000 - Rp30.000",
                     "price_source": "https://www.liputan6.com/lifestyle/read/6155625/10-makanan-khas-manokwari-yang-wajib-dicoba-pencinta-kuliner-nusantara",
                     "rating": 5,
@@ -10219,7 +10945,7 @@ const DATA_PULAU = [
                             "traditional",
                             "papua"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sup%20Ikan%20Siakap.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
                     "ingredients_source": "https://papua.tribunnews.com/2022/11/18/wisata-papua-sajian-kuliner-khas-ikan-kuah-hitam",
 
                     "price_range_ind": "Rp15.000 - Rp20.000",
@@ -10268,7 +10994,7 @@ const DATA_PULAU = [
                             "traditional",
                             "papua"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stamp%20of%20Indonesia%20-%202006%20-%20Colnect%20385078%20-%20Indonesian%20Traditional%20Foods%20-%20Aunu%20Senebre.jpeg?width=800",
+                        "image": null,
                     "ingredients_source": "https://id.wikipedia.org/wiki/Aunu_senebre",
 
                     "price_range_ind": "Harga bervariasi",
@@ -10366,7 +11092,7 @@ const DATA_PULAU = [
                             "traditional",
                             "papua"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Kelapa%20Muda.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": null,
@@ -10511,7 +11237,7 @@ const DATA_PULAU = [
                             "traditional",
                             "jayapura"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sup%20Ikan%20Siakap.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Sup_ikan",
 
                     "price_range_ind": "Rp55.000 - Rp70.000",
@@ -10989,7 +11715,7 @@ const DATA_PULAU = [
                             "food",
                             "papua barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -11136,7 +11862,7 @@ const DATA_PULAU = [
                             "food",
                             "papua"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp18.000 - Rp26.000",
@@ -11230,7 +11956,7 @@ const DATA_PULAU = [
                             "food",
                             "papua pegunungan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -11328,7 +12054,7 @@ const DATA_PULAU = [
                             "food",
                             "papua"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp18.000 - Rp26.000",
@@ -11814,7 +12540,7 @@ const DATA_PULAU = [
                             "food",
                             "papua selatan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -12243,7 +12969,7 @@ const DATA_PULAU = [
                             "food",
                             "papua pegunungan"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -12255,7 +12981,97 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Yougwa Restaurant Danau Sentani",
+                    "lokasi": "Jayapura",
+                    "catatan": "Paling viral di medsos untuk kuliner Papua karena rasa papedanya autentik + pemandangan langsung Danau Sentani",
+                    "cakupan_makanan": [
+                        "Papeda Kuah Kuning",
+                        "Ikan Kuah Hitam",
+                        "Sup Ikan Red Snapper",
+                        "Udang Selingkuh",
+                        "Sagu Lempeng",
+                        "Keladi Tumbuk",
+                        "Aunu Senebre",
+                        "Sambal Colo-Colo Papua",
+                        "Sate Kerang Papua",
+                        "Es Kelapa Asam"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Yougwa Restaurant Jayapura",
+                            "url": "https://maps.app.goo.gl/QbFcba1ES7DQpamJA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Rumah Laut Cafe & Restoran & RM Sendok Garpu",
+                    "lokasi": "Jayapura",
+                    "catatan": "Hits dan ramai di Jayapura untuk seafood bakar & masakan Nusantara/Papua",
+                    "cakupan_makanan": [
+                        "Ikan Bakar Manokwari",
+                        "Ayam Goreng Mambri",
+                        "Sate Papua",
+                        "Bubur Ayam Papua",
+                        "Tumis Sayur Papua",
+                        "Sambal Papua",
+                        "Nasi Goreng Papua Barat Daya",
+                        "Ayam Bakar/Soto/Mie Kuah/Sambal/Es Campur/Kerupuk wilayah Papua lainnya"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Rumah Laut Cafe & Restoran Jayapura",
+                            "url": "https://maps.app.goo.gl/LTFbtAEWjvgfDGdc9"
+                        },
+                        {
+                            "nama_tempat": "RM Sendok Garpu Jayapura",
+                            "url": "https://maps.app.goo.gl/ekcLxCsdDT7XtohV7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Hawai Bakery & Pit's Corner Papua Specialty Coffee",
+                    "lokasi": "Manokwari & Jayapura",
+                    "catatan": "Viral untuk oleh-oleh abon gulung & kopi Papua yang ramai anak muda",
+                    "cakupan_makanan": [
+                        "Abon Gulung",
+                        "Kue Lontar",
+                        "Kue Basah Papua Barat/Barat Daya",
+                        "Kopi Khas Papua",
+                        "Kopi Khas Papua Pegunungan"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Hawai Bakery Manokwari",
+                            "url": "https://maps.app.goo.gl/vV8Cs68NK9zWkH6a9"
+                        },
+                        {
+                            "nama_tempat": "Pit's Corner Jayapura",
+                            "url": "https://maps.app.goo.gl/gbFrhbLj2qA1Urpg6"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "Pasar Mama-Mama / Kuliner Tradisional Sentani",
+                    "lokasi": "Jayapura",
+                    "catatan": "Sering muncul di vlog wisata kuliner ekstrem Papua",
+                    "cakupan_makanan": [
+                        "Sate Ulat Sagu"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Pasar Mama-Mama Papua Jayapura",
+                            "url": "https://maps.app.goo.gl/x9aMz9ugKgb2831c8"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 6,
@@ -12533,7 +13349,7 @@ const DATA_PULAU = [
                             "bali breakfast",
                             "turmeric rice"
                         ],
-                        "image": null,
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20goreng%20indonesia.jpg?width=800",
                     "price_range_ind": "Harga bervariasi",
                     "price_source": null,
                     "rating": null,
@@ -12629,7 +13445,7 @@ const DATA_PULAU = [
                             "traditional",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20Campur%20Bali.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nasi%20goreng%20indonesia.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Nasi_campur",
 
                     "price_range_ind": "Rp15.000 - Rp30.000",
@@ -13305,7 +14121,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -13452,7 +14268,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -13550,7 +14366,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -13599,7 +14415,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -14210,7 +15026,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -14406,7 +15222,7 @@ const DATA_PULAU = [
                             "food",
                             "bali"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp5.000 - Rp15.000",
@@ -14708,7 +15524,192 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Ayam Betutu Ibu Mira Dewi Sri",
+                    "lokasi": "Kuta , Bali",
+                    "catatan": "Ayam betutu halal paling hits di area Kuta, bumbu rempahnya meresap dan selalu ramai wisatawan",
+                    "cakupan_makanan": [
+                        "Ayam Betutu",
+                        "Bebek Betutu",
+                        "Plecing Kangkung",
+                        "Sate Lilit Ayam/Ikan",
+                        "Sambal Matah",
+                        "Sambal Embe",
+                        "Kacang Goreng Bali"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Ayam Betutu Ibu Mira Dewi Sri",
+                            "url": "https://maps.app.goo.gl/dS25bzdQJ2KBrKRRA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Warung Mak Beng",
+                    "lokasi": "Sanur, Denpasar, Bali",
+                    "catatan": "Warung legendaris di Sanur yang selalu antre panjang demi seporsi ikan goreng dan sup kepala ikan segarnya",
+                    "cakupan_makanan": [
+                        "Ikan Goreng Khas Sanur",
+                        "Sup Kepala Ikan",
+                        "Sambal Terasi Bali"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Warung Mak Beng",
+                            "url": "https://maps.app.goo.gl/xFZ4ZxY5PCCNJqNi6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Nasi Ayam Kedewatan Ibu Mangku",
+                    "lokasi": "Ubud / Denpasar / Seminyak, Bali",
+                    "catatan": "Nasi campur ayam khas Ubud paling viral dengan ribuan ulasan positif, wajib masuk daftar kuliner Bali",
+                    "cakupan_makanan": [
+                        "Nasi Campur Ayam Bali",
+                        "Sate Lilit",
+                        "Lawar Ayam",
+                        "Telur Pindang",
+                        "Ayam Suwir Pedas",
+                        "Kacang Tanah Goreng"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Nasi Ayam Kedewatan Ibu Mangku",
+                            "url": "https://maps.app.goo.gl/puB8PXdm8HScV7WYA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Warung Wardani - Yudistira Denpasar",
+                    "lokasi": "Denpasar, Bali",
+                    "catatan": "Nasi campur Bali halal legendaris di Denpasar dengan lauk komplit, langganan wisatawan dan artis",
+                    "cakupan_makanan": [
+                        "Nasi Campur Bali Halal",
+                        "Sate Tusuk Daging Sapi",
+                        "Dendeng Sapi Balado",
+                        "Empal",
+                        "Udang Goreng",
+                        "Sayur Nangka"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Warung Wardani - Yudistira Denpasar",
+                            "url": "https://maps.app.goo.gl/qqQy7BmQHcPugFNSA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Bebek Tepi Sawah",
+                    "lokasi": "Ubud, Gianyar, Bali",
+                    "catatan": "Restoran bebek goreng krispi ikonik di Ubud dengan suasana sawah asri, selalu ramai tamu domestik & mancanegara",
+                    "cakupan_makanan": [
+                        "Bebek Goreng Krispi (Bebek Tepi Sawah)",
+                        "Bebek Timbungan",
+                        "Tahu/Tempe Goreng",
+                        "Aneka Sambal Bali (Matah, Ulek, Rajang)"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Bebek Tepi Sawah",
+                            "url": "https://maps.app.goo.gl/yVSHbRLm35squjaz5"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Pie Susu Dhian & Jaje Bali",
+                    "lokasi": "Denpasar / Kuta, Bali",
+                    "catatan": "Pusat oleh-oleh pie susu dan jajanan tradisional Bali paling populer yang selalu diserbu wisatawan",
+                    "cakupan_makanan": [
+                        "Pie Susu Bali",
+                        "Laklak",
+                        "Klepon Bali",
+                        "Jaje Injin (Bubur Ketan Hitam)",
+                        "Es Daluman (Es Cincau Hijau Bali)",
+                        "Kopi Kintamani"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Pie Susu Dhian & Jaje Bali",
+                            "url": "https://maps.app.goo.gl/Qd7RDk44mvcFA7VV7"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "Warung Babi Guling Ibu Oka",
+                    "lokasi": "Ubud, Gianyar, Bali",
+                    "catatan": "Babi guling paling legendaris di Ubud yang terkenal hingga mancanegara, selalu penuh saat jam makan siang",
+                    "cakupan_makanan": [
+                        "Babi Guling (Kulit Babi Panggang, Daging Babi Bumbu Base Genep)",
+                        "Lawar Merah/Putih (dengan darah babi)",
+                        "Urutan (Sosis Babi Bali)",
+                        "Gorengan Babi",
+                        "Sup Balung/Babi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Warung Babi Guling Ibu Oka",
+                            "url": "https://maps.app.goo.gl/ikLmDy7NnBK1Gacg7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Warung Babi Guling Pak Malen",
+                    "lokasi": "Seminyak, Badung, Bali",
+                    "catatan": "Sangat viral di TikTok & YouTube sebagai babi guling paling ramai di kawasan Seminyak",
+                    "cakupan_makanan": [
+                        "Nasi Babi Guling Komplit",
+                        "Sate Babi Lilit",
+                        "Kerupuk Kulit Babi (Samcam)",
+                        "Lawar Nangka Babi",
+                        "Kuah Balung"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Warung Babi Guling Pak Malen",
+                            "url": "https://maps.app.goo.gl/N5z7SM9tdCZfoD8e6"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Warung Babi Guling Sari Bp.Dobiel",
+                    "lokasi": "Nusa Dua, Badung, Bali",
+                    "catatan": "Babi guling favorit warga lokal dan wisatawan di Nusa Dua, sering habis lebih awal karena antrean",
+                    "cakupan_makanan": [
+                        "Babi Guling Spesial",
+                        "Jeroan Babi Goreng",
+                        "Sate Babi Manis",
+                        "Sayur Ares (Batang Pisang muda kuah kaldu babi)"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Warung Babi Guling Sari Bp.Dobiel",
+                            "url": "https://maps.app.goo.gl/Y3zLrHgyNo35fo3K7"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Naughty Nuri's Warung Seminyak",
+                    "lokasi": "Ubud / Seminyak, Bali",
+                    "catatan": "Iga babi bakar paling ikonik dan viral di Bali, terkenal dengan bumbu bakaran khas dan suasananya yang ramai",
+                    "cakupan_makanan": [
+                        "Pork Ribs (Iga Babi Bakar Bumbu Bali)",
+                        "Pork Chop",
+                        "Sate Babi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Naughty Nuri's Warung Seminyak",
+                            "url": "https://maps.app.goo.gl/8VVpBoxmwmg637en6"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 7,
@@ -15622,7 +16623,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -15818,7 +16819,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -16014,7 +17015,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara barat"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp20.000",
@@ -16063,7 +17064,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -16357,7 +17358,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -16455,7 +17456,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -16504,7 +17505,7 @@ const DATA_PULAU = [
                             "food",
                             "nusa tenggara timur"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -17196,7 +18197,96 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Ayam Taliwang Moerad / Taliwang Irama",
+                    "lokasi": "Mataram, Lombok",
+                    "catatan": "Paling sering direkomendasikan di TikTok/YouTube untuk ayam taliwang terenak di Lombok, selalu ramai",
+                    "cakupan_makanan": [
+                        "Ayam Taliwang",
+                        "Plecing Kangkung",
+                        "Beberuk Terong",
+                        "Bebalung",
+                        "Ayam Bakar Nusa Tenggara Barat",
+                        "Sate Nusa Tenggara Barat",
+                        "Tumis Sayur Nusa Tenggara Barat",
+                        "Sambal Nusa Tenggara Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Ayam Taliwang Moerad Mataram",
+                            "url": "https://maps.app.goo.gl/c6Xead8c5DC9VUQTA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Sate Rembiga Ibu Sinnaseh & Sate Bulayak Suranadi",
+                    "lokasi": "Lombok",
+                    "catatan": "Sate Rembiga Ibu Sinnaseh sangat viral dengan ribuan ulasan, ramai terus",
+                    "cakupan_makanan": [
+                        "Sate Bulayak",
+                        "Sate Susu",
+                        "Nasi Puyung",
+                        "Nasi Goreng Nusa Tenggara Barat",
+                        "Bubur Ayam Nusa Tenggara Barat",
+                        "Es Campur Nusa Tenggara Barat"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Sate Rembiga Ibu Sinnaseh Lombok",
+                            "url": "https://maps.app.goo.gl/imx9jU4U5feGDEkn8"
+                        },
+                        {
+                            "nama_tempat": "Sate Bulayak Suranadi",
+                            "url": "https://maps.app.goo.gl/UkR2WTAmQob9ccZKA"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Ikan Kuah Asam Tenau & Kampung Ujung",
+                    "lokasi": "Kupang & Labuan Bajo",
+                    "catatan": "Spot kuliner paling ramai dan sering masuk vlog wisata NTT",
+                    "cakupan_makanan": [
+                        "Se'i Sapi",
+                        "Ikan Kuah Asam",
+                        "Jagung Bose",
+                        "Catemak Jagung",
+                        "Kolo (Nasi Bakar Bambu)",
+                        "Rumpu Rampe",
+                        "Jawada",
+                        "Ikan Bakar/Ayam Bakar/Nasi Goreng/Mie Kuah/Tumis Sayur/Sambal/Es Campur/Kopi/Kue Basah Nusa Tenggara Timur"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Ikan Kuah Asam Tenau Kupang",
+                            "url": "https://maps.app.goo.gl/caMQ1BVjXy66cHrS6"
+                        },
+                        {
+                            "nama_tempat": "Kampung Ujung Labuan Bajo",
+                            "url": "https://maps.app.goo.gl/fMhSwgU6dqij65466"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": [
+                {
+                    "nama_restoran": "Se'i Babi Aroma",
+                    "lokasi": "Kupang",
+                    "catatan": "Sangat terkenal dan viral sebagai pelopor se'i babi terenak di Kupang, selalu ramai pembeli",
+                    "cakupan_makanan": [
+                        "Daging Se'i Babi"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Depot Se'i Babi Aroma Kupang",
+                            "url": "https://maps.app.goo.gl/XQDxYJBWLf8mLgm2A"
+                        }
+                    ]
+                }
+            ]
+        }
     },
     {
         "id": 8,
@@ -17259,7 +18349,7 @@ const DATA_PULAU = [
                             "spice islands soup",
                             "maluku fish"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sup%20Ikan%20Siakap.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
                     "price_range_ind": "Rp25.000 - Rp50.000",
                     "price_source": "https://www.liputan6.com/lifestyle/read/6177151/4-kuliner-khas-ternate-berbahan-dasar-seafood-dan-rempah-lokal-yang-menggoda-selera",
                     "rating": null,
@@ -17517,7 +18607,7 @@ const DATA_PULAU = [
                             "traditional",
                             "ambon"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Smoked%20tuna%20from%20Maluku.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ikan%20kakap%20bakar%20madu.JPG?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Cakalang",
 
                     "price_range_ind": "Rp15.000 - Rp25.000",
@@ -17713,7 +18803,7 @@ const DATA_PULAU = [
                             "traditional",
                             "ambon"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20kacang%20merah%20Ternate.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_kacang_merah",
 
                     "price_range_ind": "Rp5.000 - Rp10.000",
@@ -17958,7 +19048,7 @@ const DATA_PULAU = [
                             "traditional",
                             "ternate"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sayori%20lilin%20(Saccharum%20edule).jpg?width=800",
+                        "image": null,
                     "ingredients_source": "https://id.wikipedia.org/wiki/Sayur_lilin",
 
                     "price_range_ind": "Harga bervariasi",
@@ -18105,7 +19195,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -18203,7 +19293,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -18350,7 +19440,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -18585,7 +19675,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -18722,7 +19812,7 @@ const DATA_PULAU = [
                         ],
                         "is_halal": true,
                         "is_vegetarian": true,
-                        "ingredients_ind": [
+                        "search_keywords_ind": [
                             "es campur",
                             "maluku",
                             "indonesia"
@@ -19014,7 +20104,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -19063,7 +20153,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -19206,7 +20296,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto%20ayam.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Soto-Zen-Master-Dogen-Zenji-Portrait.png?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Soto",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -19353,7 +20443,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -19402,7 +20492,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku utara"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Es%20Campur%2C%202019.jpg?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Balinese%20Fish%20Sambal%20-%20Balinese%20House%2C%20Brighton%202026-05-17.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Es_campur",
 
                     "price_range_ind": "Rp12.000 - Rp30.000",
@@ -19592,7 +20682,7 @@ const DATA_PULAU = [
                             "food",
                             "maluku"
                         ],
-                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20ayam%20chicken%20porridge.JPG?width=800",
+                        "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubur%20pedas%20melayu.jpg?width=800",
                     "ingredients_source": "https://id.wikipedia.org/wiki/Bubur_ayam",
 
                     "price_range_ind": "Rp10.000 - Rp15.000",
@@ -19647,7 +20737,84 @@ const DATA_PULAU = [
                     }
                 ]
             }
-        ]
+        ],
+        "restoran": {
+            "halal": [
+                {
+                    "nama_restoran": "Sari Gurih Beach Restaurant",
+                    "lokasi": "Lateri, Ambon",
+                    "catatan": "Pernah viral di-review banyak food vlogger/TV kuliner karena ikan goreng & sambal colo-colonya yang enak banget dengan view pantai",
+                    "cakupan_makanan": [
+                        "Ikan Bakar Dabu-dabu",
+                        "Ikan Kuah Pala Banda",
+                        "Ikan Asar",
+                        "Nasi Lapola",
+                        "Sambal Colo-Colo",
+                        "Sambal Maluku",
+                        "Kohu-Kohu",
+                        "Tumis Sayur Maluku",
+                        "Ayam Bakar Maluku",
+                        "Sate Maluku",
+                        "Soto Maluku",
+                        "Mie Kuah Maluku",
+                        "Bubur Ayam Maluku"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Sari Gurih Beach Restaurant Ambon",
+                            "url": "https://maps.app.goo.gl/9hYbgefGiNnsYFyK8"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "Rumah Kopi Sibu-Sibu",
+                    "lokasi": "Ambon",
+                    "catatan": "Kedai kopi paling ikonik dan ramai di Ambon, viral karena kopi rempah rarobang & camilan khas Maluku",
+                    "cakupan_makanan": [
+                        "Bagea Kenari",
+                        "Roti Kenari",
+                        "Halua Kenari",
+                        "Sagu Gula",
+                        "Kasbi Kompa",
+                        "Pisang Asar",
+                        "Es Kacang Merah Ambon",
+                        "Es Campur Maluku",
+                        "Kue Basah Maluku",
+                        "Kopi Khas Maluku"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "Rumah Kopi Sibu-Sibu Ambon",
+                            "url": "https://maps.app.goo.gl/6xUSP3znki19zXuv5"
+                        }
+                    ]
+                },
+                {
+                    "nama_restoran": "RM Floridas & Pondok Lesehan Pantai Falajawa",
+                    "lokasi": "Ternate, Maluku Utara",
+                    "catatan": "Spot paling ramai di Ternate untuk menyantap gohu ikan segar & seafood bakar",
+                    "cakupan_makanan": [
+                        "Gohu Ikan",
+                        "Sayur Lilin",
+                        "Ayam Bakar Maluku Utara",
+                        "Ikan Bakar Maluku Utara",
+                        "Sate Maluku Utara",
+                        "Soto Maluku Utara",
+                        "Es Campur Maluku Utara",
+                        "Kopi Khas Maluku Utara",
+                        "Kue Basah Maluku Utara",
+                        "Kerupuk Maluku Utara"
+                    ],
+                    "google_maps": [
+                        {
+                            "nama_tempat": "RM Floridas Ternate",
+                            "url": "https://maps.app.goo.gl/2QjAH4XPXtucRQi26"
+                        }
+                    ]
+                }
+            ],
+            "non_halal": []
+        }
     }
 ]
 
