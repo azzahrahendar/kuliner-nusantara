@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import "./splash.css"
 import { Montserrat } from "next/font/google";
 import SplashScreen from "@/components/SplashScreen";
+import ChatAI from "@/components/ChatAI";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -54,6 +55,7 @@ export default function RootLayout({ children }) {
         <SplashScreen/>
         <Navbar/>
         {children}
+        <ChatAI/>
       </body>
     </html>
   );

@@ -3,14 +3,15 @@
 import Footer from "@/components/Footer"
 import { useParams, useRouter } from "next/navigation"
 import { useState, useEffect, Suspense } from "react"
-import { getMenuById } from "@/app/components/route"
-import { FaArrowRight, FaStar, FaUtensils, FaMapLocation } from "react-icons/fa6"
+import { getMenuById, getRecomendationMenu } from "@/app/components/route"
+import { FaArrowRight, FaStar, FaUtensils, FaMapLocation, FaMapPin } from "react-icons/fa6"
 import Link from "next/link"
 
 function DetailMakananContent() {
     const params = useParams();
     const router = useRouter();
     const [makanan, setMakanan] = useState(null)
+    const [recomMenu, setRecomMenu] = useState([])
     const [activeTab, setActiveTab] = useState("deskripsi")
 
     useEffect(() => {
@@ -18,6 +19,10 @@ function DetailMakananContent() {
             const data = getMenuById(params.id);
             setMakanan(data)
         }
+        const rekomendasi = getRecomendationMenu(6)
+            .filter((item) => item.id !== params?.id)
+            .slice(0, 5)
+        setRecomMenu(rekomendasi)
     },[params]);
 
     if (!makanan) {
@@ -208,7 +213,7 @@ function DetailMakananContent() {
                                                     target="_blank"
                                                     rel="noopener noreferrer"
                                                     title={map.nama_tempat}
-                                                    className="w-full h-fit sm:text-base text-sm justify-center items-center flex bg-white/75 text-black px-3 py-1.5 rounded-lg font-semibold hover:bg-white/50 text-nowrap gap-2 font-[Montserrat] shadow-sm mr-4laku"
+                                                    className="w-full h-fit sm:text-base text-sm justify-center items-center flex bg-white/75 text-black px-3 py-1.5 rounded-lg font-semibold hover:bg-white/50 text-nowrap gap-2 font-[Montserrat] shadow-sm mr-4"
                                                 >
                                                     <FaMapLocation className="text-black" aria-hidden="true" />
                                                     Lihat Detail
@@ -224,7 +229,72 @@ function DetailMakananContent() {
                         </p>
                     )}
                 </div>
+
+                {/* --- Section: Rekomendasi Kuliner --- */}
+                <section className="w-full px-6 py-10 flex flex-col gap-6">
+                    <div className="flex w-full flex-row justify-between items-center">
+                        <div>
+                            <h2 className="font-[Playfair_Display] text-4xl font-bold">
+                                Rekomendasi Kuliner
+                            </h2>
+                            <p className="font-[Montserrat] text-gray-500 text-sm">
+                                Pilihan makanan khas yang sering dicari
+                            </p>
+                        </div>
+                        {/* Link Lihat Semua (Desktop) */}
+                        <div>
+                            <Link href="/jelajahi" className="sm:flex hidden items-center gap-2 font-[Montserrat]">
+                                Lihat semua <FaArrowRight />
+                            </Link>
+                        </div>
+                    </div>
+
+                    {/* Grid Card Rekomendasi Kuliner */}
+                    <div className="flex w-full min-h-72 justify-center">
+                        <ul className="flex flex-wrap gap-4 text-xl px-3 font-[Montserrat] justify-center">
+                            {recomMenu.map((recom) => (
+                                <li
+                                    key={recom.id}
+                                    className="sm:w-68 w-full h-70 flex-col rounded-2xl bg-linear-to-br from-white via-[#fffaf2] to-[#faeedb] border border-amber-200/70 shadow-lg shadow-amber-900/5 hover:border-amber-400 hover:shadow-xl hover:shadow-amber-500/15 hover:-translate-y-1.5 transition-all duration-300 text-stone-800"
+                                >
+                                    <Link href={`/jelajahi/${recom.id}`}>
+                                        <img
+                                            src={recom.image}
+                                            alt={recom.name}
+                                            className="w-full h-40 object-cover rounded-xl p-2"
+                                        />
+                                        <span className="flex flex-col py-2 mx-2">
+                                            <p className="text-xs text-black truncate flex bg-amber-500 w-fit px-2 py-0.5 rounded-full">
+                                                {recom.pulau}
+                                            </p>
+                                            <h3 className="text-lg font-bold font-[Playfair_Display] truncate">
+                                                {recom.name}
+                                            </h3>
+                                            <p className="text-xs flex items-center gap-1 text-gray-500">
+                                                <FaMapPin className="text-black" /> {recom.origin}, {recom.pulau}
+                                            </p>
+                                            <p className="text-xs flex pt-0.5 gap-1">
+                                                Kisaran harga: <span>{recom.price_range_ind}</span>
+                                            </p>
+                                            <p className="text-xs items-center flex gap-1 pt-1">
+                                                <FaStar /> {recom.rating || "Tidak ada"}
+                                            </p>
+                                        </span>
+                                    </Link>
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+
+                    {/* Link Lihat Semua (Mobile) */}
+                    <div>
+                        <Link href="/jelajahi" className="sm:hidden flex items-center gap-2 font-[Montserrat]">
+                            Lihat semua <FaArrowRight />
+                        </Link>
+                    </div>
+                </section>
             </div>
+            
         </div>
     )
 }
