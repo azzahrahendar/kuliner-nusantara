@@ -105,11 +105,22 @@ export function getRestoranByMenu(menuName, pulauName) {
             is_halal: false,
         }))
 
-        // Ambil restoran yang cakupan_makanan-nya berisi nama makanan ini
-        return [...halalList, ...nonHalalList].filter((resto) =>
-            resto.cakupan_makanan?.some(
-                (makanan) => makanan.toLowerCase().trim().includes(targetMenu)
+        // Ambil restoran yang cakupan_makanan-nya berisi nama makanan ini,
+        // lalu pecah per google_maps agar 1 tempat = 1 card
+        return [...halalList, ...nonHalalList]
+            .filter((resto) =>
+                resto.cakupan_makanan?.some(
+                    (makanan) => makanan.toLowerCase().trim().includes(targetMenu)
+                )
             )
-        )
+            .flatMap((resto) =>
+                resto.google_maps?.length > 0
+                    ? resto.google_maps.map((map) => ({
+                          ...resto,
+                          nama_tempat: map.nama_tempat,
+                          map_url: map.url,
+                      }))
+                    : [{ ...resto, nama_tempat: resto.nama_restoran, map_url: null }]
+            )
     })
 }

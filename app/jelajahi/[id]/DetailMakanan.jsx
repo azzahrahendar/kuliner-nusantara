@@ -1,5 +1,6 @@
 'use client'
 
+import Footer from "@/components/Footer"
 import { useParams, useRouter } from "next/navigation"
 import { useState, useEffect, Suspense } from "react"
 import { getMenuById } from "@/app/components/route"
@@ -161,7 +162,7 @@ function DetailMakananContent() {
                             {makanan.restoran.map((resto, index) => (
                                 <div
                                     key={index}
-                                    className="flex flex-col sm:flex-row overflow-hidden w-full min-h-70"
+                                    className="flex flex-col sm:flex-row overflow-hidden w-full min-h-70 bg-white/50 rounded-xl"
                                 >
                                     {/* BAGIAN KIRI: Preview Lokasi Restoran */}
                                     <div className="flex flex-col sm:flex-row w-full">
@@ -198,23 +199,22 @@ function DetailMakananContent() {
 
                                     {/* BAGIAN KANAN: Detail Restoran */}
                                         {/* Loop array google_maps */}
-                                        <ul className="flex flex-wrap gap-2 mt-3 items-center">
+                                        <div
+                                         className="flex flex-wrap gap-2 mt-3 items-center">
                                             {resto.google_maps?.map((map, mapIdx) => (
-                                                <li key={mapIdx}>
-                                                    <a
-                                                        href={map.url}
-                                                        target="_blank"
-                                                        rel="noopener noreferrer"
-                                                        className="w-full h-fit sm:text-base text-sm justify-center items-center flex bg-white/75 text-black px-3 py-1.5 rounded-lg font-semibold hover:bg-white/50 text-nowrap gap-2 font-[Montserrat] shadow-lg"
-                                                    >
-                                                    {/* Lihat Detail */}
-                                                    <FaMapLocation
-                                                    className="text-black"/> 
-                                                     {map.nama_tempat}
-                                                    </a>
-                                                </li>
+                                                <a
+                                                    key={mapIdx}
+                                                    href={map.url}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    title={map.nama_tempat}
+                                                    className="w-full h-fit sm:text-base text-sm justify-center items-center flex bg-white/75 text-black px-3 py-1.5 rounded-lg font-semibold hover:bg-white/50 text-nowrap gap-2 font-[Montserrat] shadow-sm mr-4laku"
+                                                >
+                                                    <FaMapLocation className="text-black" aria-hidden="true" />
+                                                    Lihat Detail
+                                                </a>
                                             ))}
-                                        </ul>
+                                        </div>
                                 </div>
                             ))}
                         </div>
@@ -232,15 +232,16 @@ function DetailMakananContent() {
 export default function DetailMakanan() {
     return (
         <Suspense
-            fallback={
-                <div className="flex w-full min-h-screen justify-center items-center bg-[#f5ebdd] font-[Montserrat] overflow-hidden">
+        fallback={
+            <div className="flex w-full min-h-screen justify-center items-center bg-[#f5ebdd] font-[Montserrat] overflow-hidden">
                     <p className="text-stone-500 font-semibold animate-pulse text-sm">
                         Memuat data kuliner...
                     </p>
                 </div>
             }
-        >
+            >
             <DetailMakananContent />
+            <Footer/>
         </Suspense>
     );
 }
